@@ -33,6 +33,9 @@ Le projet suit une organisation rigoureuse en packages pour assurer la maintenab
 - SDK Android Minimum : API 24 (Android 7.0).
 - Dépendances principales incluses : Room 2.8.4 et Lifecycle 2.9.3.
 
+## Demonstration:Video
+![Video](https://github.com/user-attachments/assets/b6e326f3-4c3a-45eb-9e11-d27bd590bd94)
+
 ## Instructions de Test
 
 1. Lancer l'application sur un émulateur ou un appareil physique.
